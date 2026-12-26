@@ -91,7 +91,7 @@ I aim to build applications that are not only visually clear, but also organized
 I'm always interested in connecting with developers, learning from the community, and collaborating on meaningful projects.
 
 - **GitHub:** [@tohidulhemel](https://github.com/tohidulhemel)
-- **LinkedIn:** [Tohidul Islam Hemel](https://www.linkedin.com/in/hemel267)
+- **LinkedIn:** [Tohidul Islam Hemel](www.linkedin.com/in/hemel267)
 - **Portfolio:** [tohidul-hemel-dev.lovable.app](https://tohidul-hemel-dev.lovable.app)
 
 ---
